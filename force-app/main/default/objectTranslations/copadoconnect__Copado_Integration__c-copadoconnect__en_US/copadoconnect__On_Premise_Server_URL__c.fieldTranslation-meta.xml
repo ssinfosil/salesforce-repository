@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Server root (https://ado.example.com/tfs) or full collection URL. Organization identifies the collection. Leave blank for Azure DevOps Cloud. --></help>
+    <label><!-- On-Premise Server URL --></label>
+    <name>copadoconnect__On_Premise_Server_URL__c</name>
+</CustomFieldTranslation>

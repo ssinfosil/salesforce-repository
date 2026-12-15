@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>copadoconnect__On_Premise_Server_URL__c</fullName>
+    <deprecated>false</deprecated>
+    <description>Optional Azure DevOps Server root or collection URL. Leave blank for Azure DevOps Services.</description>
+    <inlineHelpText>Server root (https://ado.example.com/tfs) or full collection URL. Organization identifies the collection. Leave blank for Azure DevOps Cloud.</inlineHelpText>
+    <label>On-Premise Server URL</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Url</type>
+</CustomField>
